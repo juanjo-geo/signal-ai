@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIGNAL/AI — Archivo de ediciones</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f5f5fa;color:#1a1a2e;font-family:'Arial',sans-serif;line-height:1.7;font-size:15px}
+.header{background:linear-gradient(135deg,#667eea 0%,#764ba2 50%,#f093fb 100%);padding:50px 20px;text-align:center}
+.header h1{font-size:2.6em;font-weight:800;color:#fff;letter-spacing:3px;margin-bottom:6px}
+.header .subtitle{font-size:1.1em;color:rgba(255,255,255,.9)}
+.header .desc{font-size:.85em;color:rgba(255,255,255,.7);margin-top:10px;max-width:500px;margin-left:auto;margin-right:auto}
+.container{max-width:700px;margin:0 auto;padding:40px 16px 60px}
+.container h2{font-size:18px;font-weight:700;color:#1a1a2e;margin-bottom:20px}
+.edition-list{list-style:none;padding:0}
+.edition-item{margin-bottom:12px}
+.edition-item a{display:flex;align-items:center;justify-content:space-between;background:#fff;border:1px solid #e0e0e8;border-radius:12px;padding:16px 20px;text-decoration:none;color:#1a1a2e;transition:transform .15s,box-shadow .15s}
+.edition-item a:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(102,126,234,.12);border-color:#667eea}
+.edition-date{font-weight:700;font-size:15px}
+.edition-day{font-size:13px;color:#888}
+.edition-badge{font-size:11px;background:#667eea;color:#fff;padding:3px 10px;border-radius:10px;font-weight:600}
+.edition-badge.weekly{background:linear-gradient(135deg,#667eea,#f093fb)}
+.empty-state{text-align:center;color:#999;padding:40px;font-size:14px}
+.footer{text-align:center;padding:40px 20px;color:#888;font-size:12px;background:#f0f0f5;border-top:1px solid #e0e0e8}
+.footer span{color:#667eea}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>SIGNAL/AI</h1>
+  <div class="subtitle">Archivo de ediciones</div>
+  <div class="desc">Digest diario de inteligencia artificial. Todas las ediciones disponibles para consulta.</div>
+</div>
+
+<div class="container">
+  <h2>Ediciones recientes</h2>
+  <ul class="edition-list" id="editions">
+    <!-- EDITIONS_START -->
+    <li class="edition-item">
+      <a href="ediciones/2026-03-31.html">
+        <div>
+          <div class="edition-date">31 de marzo de 2026</div>
+          <div class="edition-day">Martes</div>
+        </div>
+        <span class="edition-badge">Digest</span>
+      </a>
+    </li>
+    <li class="edition-item">
+      <a href="ediciones/2026-03-28.html">
+        <div>
+          <div class="edition-date">28 de marzo de 2026</div>
+          <div class="edition-day">Sábado</div>
+        </div>
+        <span class="edition-badge">Digest</span>
+      </a>
+    </li>
+    <!-- EDITIONS_END -->
+  </ul>
+</div>
+
+<div class="footer">
+  <span>SIGNAL/AI</span> — Un proyecto de Juan José Grillo | Atento<br>
+  Generado automáticamente con Claude
+</div>
+
+</body>
+</html>

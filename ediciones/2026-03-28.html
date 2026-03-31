@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IA HOY — 28 de marzo de 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0d0d0d;
+      color: #e8e8e8;
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      padding: 0 0 60px;
+    }
+
+    /* ── HEADER ── */
+    .header {
+      text-align: center;
+      padding: 60px 24px 40px;
+      border-bottom: 1px solid #1f1f1f;
+    }
+    .header .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #22c55e;
+      margin-bottom: 16px;
+    }
+    .header h1 {
+      font-size: clamp(38px, 8vw, 64px);
+      font-weight: 700;
+      background: linear-gradient(135deg, #ffffff 0%, #a0a0a0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+    .header .date {
+      font-size: 14px;
+      color: #666;
+      font-weight: 400;
+    }
+
+    /* ── LAYOUT ── */
+    .container { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+
+    /* ── SECTION TITLES ── */
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 44px 0 18px;
+    }
+    .section-title .dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .section-title h2 {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #888;
+    }
+    .section-title .line {
+      flex: 1;
+      height: 1px;
+      background: #1f1f1f;
+    }
+
+    /* category accent colors */
+    .empresa .dot { background: #3b82f6; }
+    .empresa .card  { border-left-color: #3b82f6; }
+    .app     .dot { background: #22c55e; }
+    .app     .card  { border-left-color: #22c55e; }
+    .modelo  .dot { background: #f97316; }
+    .modelo  .card  { border-left-color: #f97316; }
+    .ciencia .dot { background: #a855f7; }
+    .ciencia .card  { border-left-color: #a855f7; }
+
+    /* ── CARD ── */
+    .card {
+      background: #1a1a1a;
+      border-left: 3px solid #333;
+      border-radius: 8px;
+      padding: 22px 24px;
+      margin-bottom: 14px;
+      transition: background .2s;
+    }
+    .card:hover { background: #1f1f1f; }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .score {
+      font-size: 12px;
+      font-weight: 700;
+      color: #22c55e;
+      background: rgba(34,197,94,.1);
+      border: 1px solid rgba(34,197,94,.25);
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+    .source a {
+      font-size: 12px;
+      color: #60a5fa;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .source a:hover { text-decoration: underline; }
+
+    .card h3 {
+      font-size: 17px;
+      font-weight: 600;
+      color: #f0f0f0;
+      line-height: 1.45;
+      margin-bottom: 12px;
+    }
+    .card p {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #aaa;
+      margin-bottom: 14px;
+    }
+
+    .uso {
+      background: rgba(251,191,36,.06);
+      border: 1px solid rgba(251,191,36,.15);
+      border-radius: 6px;
+      padding: 11px 15px;
+      font-size: 13px;
+      font-style: italic;
+      color: #fbbf24;
+      line-height: 1.6;
+    }
+    .uso strong { font-style: normal; }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 40px 20px 0;
+      border-top: 1px solid #1a1a1a;
+      font-size: 12px;
+      color: #444;
+      line-height: 1.8;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      .header { padding: 40px 16px 28px; }
+      .card { padding: 18px 16px; }
+      .card h3 { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <p class="eyebrow">Inteligencia Artificial · Edición Diaria</p>
+    <h1>IA HOY — 28 de marzo de 2026</h1>
+    <p class="date">Las 5 noticias más importantes del ecosistema de IA en las últimas 24 horas</p>
+  </div>
+
+  <div class="container">
+
+    <!-- NOVEDADES DE EMPRESAS -->
+    <div class="section-title empresa">
+      <div class="dot"></div>
+      <h2>Novedades de Empresas</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="card empresa">
+      <div class="card-meta">
+        <span class="score">Score: 10/10</span>
+        <span class="source"><a href="https://www.cnbc.com/2026/03/26/anthropic-pentagon-dod-claude-court-ruling.html" target="_blank">↗ CNBC</a></span>
+      </div>
+      <h3>Juez federal bloquea al Pentágono de etiquetar a Anthropic como "riesgo en la cadena de suministro"</h3>
+      <p>La jueza federal Rita Lin emitió una resolución de 43 páginas que bloquea indefinidamente la decisión del Departamento de Defensa de catalogar a Anthropic como riesgo de seguridad nacional. La magistrada calificó la medida como "retaliación ilegal de Primera Enmienda" tras la negativa de Anthropic a permitir el uso de Claude en armas autónomas y vigilancia masiva de ciudadanos. La injunción fue respaldada por Microsoft, OpenAI y más de 30 empleados de Google DeepMind, y entra en vigor en 7 días.</p>
+      <div class="uso">💡 <strong>¿Cómo puedo usar esto?</strong> Este precedente establece que las empresas pueden fijar límites éticos contractuales en IA sin represalias gubernamentales — úsalo como argumento al diseñar políticas de uso responsable de IA en tu organización.</div>
+    </div>
+
+    <!-- NUEVAS APLICACIONES -->
+    <div class="section-title app">
+      <div class="dot"></div>
+      <h2>Nuevas Aplicaciones</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="card app">
+      <div class="card-meta">
+        <span class="score">Score: 9/10</span>
+        <span class="source"><a href="https://9to5google.com/2026/03/27/gemini-free-personal-intelligence-rollout/" target="_blank">↗ 9to5Google</a></span>
+      </div>
+      <h3>Google hace gratuita la Inteligencia Personal de Gemini: el asistente ahora lee tu Gmail, fotos y calendario</h3>
+      <p>Google expandió su función "Personal Intelligence" — antes exclusiva de suscriptores — a todos los usuarios gratuitos de Gemini y Chrome en Estados Unidos. La función conecta el asistente con Gmail, Calendar, Drive, Photos y YouTube para ofrecer respuestas hiper-personalizadas sin necesidad de dar contexto adicional. La privacidad es opt-in y por defecto está desactivada; disponible actualmente solo en inglés.</p>
+      <div class="uso">💡 <strong>¿Cómo puedo usar esto?</strong> Conecta tu Gmail a Gemini para que redacte respuestas con contexto de hilos anteriores, o pregúntale "¿qué reuniones tengo esta semana?" directamente sin abrir el calendario.</div>
+    </div>
+
+    <div class="card app">
+      <div class="card-meta">
+        <span class="score">Score: 8/10</span>
+        <span class="source"><a href="https://techcrunch.com/2026/03/26/google-is-launching-search-live-globally/" target="_blank">↗ TechCrunch</a></span>
+      </div>
+      <h3>Google lleva Search Live a más de 200 países con el nuevo modelo Gemini 3.1 Flash Live</h3>
+      <p>Google lanzó el 26 de marzo la expansión global de Search Live, su función de búsqueda conversacional por voz y cámara, disponible en más de 200 países y territorios. Impulsada por Gemini 3.1 Flash Live — su modelo de audio más avanzado — soporta más de 90 idiomas de forma nativa y permite hilos de conversación el doble de largos que la versión anterior. Los usuarios pueden hablar o apuntar la cámara a cualquier objeto para obtener respuestas en tiempo real.</p>
+      <div class="uso">💡 <strong>¿Cómo puedo usar esto?</strong> En reuniones o viajes, úsalo para buscar información hablando en voz alta en tu idioma — o apunta la cámara a un contrato o formulario para hacerle preguntas sin teclear nada.</div>
+    </div>
+
+    <!-- NUEVOS MODELOS -->
+    <div class="section-title modelo">
+      <div class="dot"></div>
+      <h2>Nuevos Modelos</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="card modelo">
+      <div class="card-meta">
+        <span class="score">Score: 8/10</span>
+        <span class="source"><a href="https://nvidianews.nvidia.com/news/nvidia-vera-rubin-platform" target="_blank">↗ NVIDIA Newsroom</a></span>
+      </div>
+      <h3>NVIDIA lanza la plataforma Vera Rubin: 7 nuevos chips que reducen el costo de inferencia de IA un 90%</h3>
+      <p>NVIDIA presentó en el GTC 2026 la plataforma Vera Rubin con siete chips en plena producción que prometen 10 veces menos costo de inferencia por token y 4 veces menos GPUs para entrenar modelos MoE. La plataforma incluye la CPU Vera, la GPU Rubin y aceleradores de inferencia Groq 3 LPX. AWS, Google Cloud y Microsoft desplegarán instancias Vera Rubin en el segundo semestre de 2026.</p>
+      <div class="uso">💡 <strong>¿Cómo puedo usar esto?</strong> La caída del 90% en costo de inferencia significa que ejecutar modelos grandes en la nube será drásticamente más barato — evalúa qué tareas cognitivas de alto volumen podrían automatizarse con IA a un costo accesible.</div>
+    </div>
+
+    <!-- INVESTIGACIÓN CIENTÍFICA -->
+    <div class="section-title ciencia">
+      <div class="dot"></div>
+      <h2>Investigación Científica</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="card ciencia">
+      <div class="card-meta">
+        <span class="score">Score: 7/10</span>
+        <span class="source"><a href="https://www.anl.gov/article/argonne-team-breaks-new-ground-in-aidriven-protein-design" target="_blank">↗ Argonne National Lab</a></span>
+      </div>
+      <h3>Nueva IA combina aprendizaje profundo con física para diseñar proteínas con un 13% más de precisión</h3>
+      <p>Investigadores del Laboratorio Nacional de Argonne presentaron D-I-TASSER, herramienta que combina IA con simulaciones físicas para predecir y diseñar proteínas complejas con 13% más de precisión que los métodos anteriores. A diferencia de AlphaFold, modela no solo la forma estática sino el comportamiento dinámico — cómo vibran y se mueven — abriendo nuevas vías para fármacos y biomateriales adaptativos. El trabajo fue finalista del Premio Gordon Bell de computación científica.</p>
+      <div class="uso">💡 <strong>¿Cómo puedo usar esto?</strong> Si trabajas en farma, biotech o investigación médica, D-I-TASSER está disponible vía Argonne; en el corto plazo, plataformas de diseño molecular en la nube incorporarán este enfoque para acelerar el descubrimiento de nuevos fármacos.</div>
+    </div>
+
+  </div><!-- /container -->
+
+  <footer>
+    🤖 IA HOY · 28 de marzo de 2026<br>
+    Generado automáticamente · Noticias seleccionadas por relevancia e impacto en el ecosistema global de IA
+  </footer>
+
+</body>
+</html>

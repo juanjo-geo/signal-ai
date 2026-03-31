@@ -1,0 +1,68 @@
+IA HOY — 28 de marzo de 2026
+Digest generado automáticamente | Solo para uso personal de Juan José Grillo
+============================================================
+
+5 noticias de inteligencia artificial de las últimas 24 horas
+
+------------------------------------------------------------
+[NUEVOS MODELOS] — Score: 10/10
+Anthropic confirma "Claude Mythos": el modelo más potente jamás construido, filtrado antes de su lanzamiento
+
+Un error en el sistema de gestión de contenidos de Anthropic filtró la existencia de Claude Mythos, el nuevo modelo insignia de la compañía. La empresa no lo negó: confirmó que el modelo ya completó su entrenamiento y está siendo piloteado con clientes de acceso temprano, describiéndolo como "el más capaz que hemos construido" con puntuaciones dramáticamente superiores en benchmarks de programación y razonamiento respecto a Claude 4.6 Opus. Mythos introducirá un nuevo nivel de precio por encima del actual Opus y se desplegará gradualmente, priorizando evaluadores de ciberseguridad — dado que los documentos internos advierten que el modelo podría acelerar la explotación de vulnerabilidades de software de forma significativa.
+
+¿Cómo puedo usar esto? Solicitar acceso early access a Claude Mythos a través de la API de Anthropic para explorar su capacidad de razonamiento avanzado en tareas de programación, análisis legal y resolución de problemas complejos que hoy requieren múltiples herramientas.
+
+Fuentes:
+- https://fortune.com/2026/03/26/anthropic-says-testing-mythos-powerful-new-ai-model-after-data-leak-reveals-its-existence-step-change-in-capabilities/
+- https://siliconangle.com/2026/03/27/anthropic-launch-new-claude-mythos-model-advanced-reasoning-features/
+
+------------------------------------------------------------
+[NUEVAS APLICACIONES] — Score: 9/10
+Anthropic lanza control total de escritorio con Claude y la función "Dispatch" para delegar tareas desde el celular
+
+Anthropic presentó una expansión mayor de su capacidad computer use: Claude ahora puede abrir aplicaciones, navegar en browsers, completar planillas y controlar el escritorio completo recibiendo instrucciones desde un prompt enviado por teléfono. Junto a esto, debuta Dispatch, una función de Claude Cowork que habilita conversaciones continuas entre el móvil y el escritorio para delegar tareas en movimiento. Anthropic también presentó AutoDream, un sub-agente de memoria para Claude Code que consolida y reorganiza automáticamente el historial de sesiones para evitar la saturación de contexto, activable con el comando /dream.
+
+¿Cómo puedo usar esto? Usar Dispatch para enviar instrucciones desde el celular mientras viajás, y que Claude complete en el escritorio tareas como organizar archivos, actualizar hojas de cálculo o redactar y enviar correos — sin necesidad de estar frente a la computadora.
+
+Fuentes:
+- https://releasebot.io/updates/anthropic
+
+------------------------------------------------------------
+[NUEVOS MODELOS] — Score: 8/10
+Google lanza Gemini 3.1 Flash Live: agentes de voz multimodal en tiempo real para desarrolladores
+
+Google puso disponible Gemini 3.1 Flash Live en developer preview a través del Gemini Live API en Google AI Studio, posicionándolo como "el modelo de audio y voz de mayor calidad" de la compañía hasta la fecha. El modelo permite construir agentes conversacionales que procesan voz, video y herramientas externas con baja latencia real — apuntando a la nueva generación de asistentes que responden a la velocidad de una conversación humana. El lanzamiento sigue al de Gemini 3.1 Flash-Lite (3 de marzo), que ofrece velocidades 2,5x superiores al modelo anterior a un precio 68% menor.
+
+¿Cómo puedo usar esto? Experimentar con el Gemini Live API en Google AI Studio para crear un prototipo de asistente de voz que consulte tu calendario, responda preguntas sobre documentos o automatice flujos de trabajo — todo por comando de voz en tiempo real.
+
+Fuentes:
+- https://www.marktechpost.com/2026/03/26/google-releases-gemini-3-1-flash-live-a-real-time-multimodal-voice-model-for-low-latency-audio-video-and-tool-use-for-ai-agents/
+- https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-3-1-flash-live/
+
+------------------------------------------------------------
+[NOVEDADES DE EMPRESAS] — Score: 8/10
+Meta recorta 700 empleos y duplica su apuesta: $135.000 millones en infraestructura de IA para 2026
+
+Meta ejecutó una nueva ronda de despidos — aproximadamente 700 puestos en ventas, reclutamiento y Reality Labs — mientras simultáneamente proyecta un gasto de capital de entre $115.000 y $135.000 millones en 2026, casi el doble de su inversión del año anterior. Los fondos irán a centros de datos, chips personalizados y capacidad de entrenamiento de modelos de IA. En paralelo, Zuckerberg lanzó Meta Small Business, una plataforma IA diseñada para 250 millones de pequeñas y medianas empresas, señalando que la compañía no solo construye infraestructura sino también productos de aplicación directa.
+
+¿Cómo puedo usar esto? Registrar tu empresa o emprendimiento en Meta Small Business para acceder a las nuevas herramientas de IA para publicidad, atención al cliente automatizada y análisis de métricas que Meta está integrando en su plataforma.
+
+Fuentes:
+- https://www.businesstoday.in/technology/story/meta-cuts-700-jobs-as-it-doubles-down-on-ai-522411-2026-03-26
+- https://markets.financialcontent.com/stocks/article/finterra-2026-3-26-metas-ai-transformation-analyzing-the-2026-superintelligence-pivot-and-workforce-cuts
+
+------------------------------------------------------------
+[NUEVAS APLICACIONES] — Score: 7/10
+El Protocolo MCP supera los 97 millones de instalaciones: la infraestructura de agentes ya es estándar global
+
+Datos publicados el 25 de marzo confirman que el Model Context Protocol (MCP) — el estándar abierto de Anthropic para conectar modelos de IA con herramientas y fuentes de datos externas — superó los 97 millones de instalaciones. El número confirma que MCP dejó de ser un protocolo experimental para convertirse en infraestructura fundamental del ecosistema de agentes. La noticia coincide con el cierre de NVIDIA GTC 2026, donde los frameworks empresariales de orquestación de agentes NeMoCLAW y OpenCLAW (ambos compatibles con MCP) concentraron el mayor interés de los asistentes.
+
+¿Cómo puedo usar esto? Explorar los servidores MCP disponibles en el registry oficial para conectar Claude directamente con las herramientas que usás a diario (Gmail, Google Drive, Notion, Slack, bases de datos), eliminando el copiar-pegar manual entre sistemas.
+
+Fuentes:
+- https://llm-stats.com/llm-updates
+- https://www.digitalapplied.com/blog/march-2026-ai-roundup-month-that-changed-everything
+
+============================================================
+Generado automáticamente el sábado 28 de marzo de 2026
+Digest "IA HOY" · Juan José Grillo · jjgrillom98@gmail.com
